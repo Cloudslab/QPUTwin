@@ -1,5 +1,4 @@
 cff-version: 1.2.0
-message: "If you use QPUTwin in your research, please cite the paper below (preferred-citation)."
 title: "QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors"
 type: software
 version: 0.1.0
