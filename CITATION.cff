@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use QPUTwin in your research, please cite the paper below (preferred-citation)."
+title: "QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors"
+type: software
+version: 0.1.0
+license: Apache-2.0
+date-released: 2026-10-24
+url: "https://koustavmondal.com/qputwin-docs/"
+repository-code: "https://github.com/Cloudslab/QPUTwin"
+authors:
+  - family-names: Mondal
+    given-names: Koustav Kumar
+    email: koustav@koustavmondal.com
+abstract: >-
+  QPUTwin is an open-source quantum digital twin and QPU emulator. It reproduces
+  seven commercial quantum processors - trapped-ion Quantinuum Helios and IonQ Forte,
+  and superconducting Rigetti Ankaa-3, IQM Emerald, IBM Heron r3, IBM Nighthawk and
+  Google Willow - with their native gates, qubit connectivity, calibrated noise and
+  gate timing, behind a fault-tolerant OpenQASM 2.0/3.x service with density-matrix
+  and quantum-trajectory engines, calibration-aware qubit routing and additive
+  latency telemetry for benchmarking.
+keywords:
+  - quantum digital twin
+  - QPU emulator
+  - quantum noise model
+  - density matrix
+  - quantum trajectories
+  - trapped ion
+  - superconducting qubits
+  - OpenQASM
+  - qubit routing
+  - quantum benchmarking
+preferred-citation:
+  type: article
+  title: "QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors"
+  authors:
+    - family-names: Mondal
+      given-names: Koustav Kumar
+    - family-names: Buyya
+      given-names: Rajkumar
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.00700"
+  doi: "10.48550/arXiv.2612.00700"
+  url: "https://arxiv.org/abs/2612.00700"

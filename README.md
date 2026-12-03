@@ -1,10 +1,31 @@
-# QPUTwin: Calibration-Faithful Digital Twins of Trapped-Ion and Superconducting Quantum Processors
+<div align="center">
 
-![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue)
+# QPUTwin
+
+### Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors
+
+[![arXiv](https://img.shields.io/badge/arXiv-2612.00700-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.00700)
+[![Documentation](https://img.shields.io/badge/docs-koustavmondal.com%2Fqputwin--docs-0B3D78?logo=materialformkdocs&logoColor=white)](https://koustavmondal.com/qputwin-docs/)
+[![Video](https://img.shields.io/badge/video-11--min%20overview-FF0000?logo=youtube&logoColor=white)](https://youtu.be/Gcb2OVOX6tg)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+<br>
+![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-3776AB?logo=python&logoColor=white)
 ![OpenQASM](https://img.shields.io/badge/OpenQASM-2.0%20%7C%203.x-6f42c1)
 ![Tests](https://img.shields.io/badge/tests-616%20unit%20%2B%2047%20live-brightgreen)
-![Docker](https://img.shields.io/badge/docker-compose-2496ED)
-![License](https://img.shields.io/badge/license-Apache--2.0-blue)
+![Docker](https://img.shields.io/badge/docker-compose-2496ED?logo=docker&logoColor=white)
+
+**[📖 Documentation](https://koustavmondal.com/qputwin-docs/)** &nbsp;·&nbsp;
+**[📄 Paper](https://arxiv.org/abs/2612.00700)** &nbsp;·&nbsp;
+**[🎬 Video](https://youtu.be/Gcb2OVOX6tg)** &nbsp;·&nbsp;
+**[🚀 Quick start](#quick-start)** &nbsp;·&nbsp;
+**[📝 Cite](#citation)**
+
+Koustav Kumar Mondal · Rajkumar Buyya<br>
+<sub>Quantum Cloud Computing and Distributed Systems (qCLOUDS) Lab · School of Computing and Information Systems · The University of Melbourne</sub>
+
+</div>
+
+---
 
 **QPUTwin** is an open-source **quantum digital twin** and **QPU emulator**. It reproduces seven real quantum processors behind one OpenQASM API, modelling each one's native gate set, qubit connectivity, calibrated noise and gate timing. Every processor runs as its own containerised twin; a FastAPI orchestrator routes OpenQASM 2.0/3.x circuits to them and returns results with exact, additive latency telemetry.
 
@@ -19,6 +40,25 @@
 | `google_willow` | Google Willow (`willow_pink`) | Superconducting | 105 | Square grid (Google's map) |
 
 The IBM and Google twins are built from the vendors' own published calibration snapshots, with every qubit and coupler.
+
+> [!NOTE]
+> The paper describing QPUTwin is on arXiv: **[arXiv:2612.00700](https://arxiv.org/abs/2612.00700)**. If QPUTwin helps your research, please [cite it](#citation).
+
+## Documentation
+
+> [!TIP]
+> **Full documentation: [koustavmondal.com/qputwin-docs](https://koustavmondal.com/qputwin-docs/)**: installation, the full API, the physics, operations and the benchmark results.
+
+| Start here | |
+|---|---|
+| [Getting started](https://koustavmondal.com/qputwin-docs/getting-started/) | installation, quick start, tutorial |
+| [Concepts](https://koustavmondal.com/qputwin-docs/concepts/) | digital twins, architecture, execution pipeline, devices |
+| [User guide](https://koustavmondal.com/qputwin-docs/guide/) | jobs, OpenQASM, compilation, noise, engines, routing, timing, calibration, telemetry |
+| [Reference](https://koustavmondal.com/qputwin-docs/reference/) | HTTP API, parameters, responses, errors, configuration |
+| [Operations](https://koustavmondal.com/qputwin-docs/operations/) | deployment, scaling, security, monitoring |
+| [Research](https://koustavmondal.com/qputwin-docs/research/) | benchmarks, simulator comparison, validation, reproducibility, limitations |
+
+An [11-minute video overview](https://youtu.be/Gcb2OVOX6tg) walks through the motivation, the design and the twins running on a live deployment.
 
 ## Highlights
 
@@ -57,21 +97,30 @@ Measured on a 16-vCPU, 62.8 GiB server against Qiskit Aer, the Amazon Braket loc
 * **Vendors' own noise models.** The IBM and Google twins reproduce them to a median |Δ| of 0.0011–0.0014.
 * **Saturation.** With 21 workers on all 16 vCPUs for ten minutes, all 90 326 light and 5 756 heavy jobs completed, oversized jobs were refused, and no container ran out of memory.
 
-## Documentation
+## Citation
 
-Everything else (installation, the full API, the physics, operations and the benchmark results) is in the documentation site: **<https://koustavmondal.com/qputwin-docs/>**.
+If you use QPUTwin in your research, please cite the paper:
 
-| Start here | |
-|---|---|
-| [Getting started](https://koustavmondal.com/qputwin-docs/getting-started/) | installation, quick start, tutorial |
-| [Concepts](https://koustavmondal.com/qputwin-docs/concepts/) | digital twins, architecture, execution pipeline, devices |
-| [User guide](https://koustavmondal.com/qputwin-docs/guide/) | jobs, OpenQASM, compilation, noise, engines, routing, timing, calibration, telemetry |
-| [Reference](https://koustavmondal.com/qputwin-docs/reference/) | HTTP API, parameters, responses, errors, configuration |
-| [Operations](https://koustavmondal.com/qputwin-docs/operations/) | deployment, scaling, security, monitoring |
-| [Research](https://koustavmondal.com/qputwin-docs/research/) | benchmarks, simulator comparison, validation, reproducibility, limitations |
+> Koustav Kumar Mondal and Rajkumar Buyya. **QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors.** arXiv:2612.00700, 2026.
+
+```bibtex
+@misc{mondal2026qputwincalibrationfaithfulserviceorienteddigital,
+      title={QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconducting Quantum Processors},
+      author={Koustav Kumar Mondal and Rajkumar Buyya},
+      year={2026},
+      eprint={2612.00700},
+      archivePrefix={arXiv},
+      primaryClass={cs.ET},
+      url={https://arxiv.org/abs/2612.00700},
+}
+```
+
+GitHub's **"Cite this repository"** button gives the same reference, read from [`CITATION.cff`](CITATION.cff).
 
 ## License
 
 Apache License 2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
-Koustav Kumar Mondal · koustav@koustavmondal.com
+<div align="center">
+<sub>© 2026 Koustav Kumar Mondal · qCLOUDS Lab, The University of Melbourne · <a href="mailto:contact@koustavmondal.com">contact@koustavmondal.com</a></sub>
+</div>
